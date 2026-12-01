@@ -1,22 +1,47 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T02:40:01.460Z",
+  "updatedAt": "2026-12-01T19:56:32.317Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-01T02:40:01.457Z",
-    "lastSuccessAt": "2026-12-01T02:40:01.457Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-01T19:56:30.463Z",
+    "lastSuccessAt": "2026-12-01T19:56:30.463Z",
+    "lastRunStatus": "checked-9-posts"
   },
   "latestObservedPost": {
-    "id": "2125853628250599730",
-    "text": "Banked reset is online",
-    "url": "https://x.com/thsottiaux/status/2125853628250599730",
-    "postCreatedAt": "2026-11-26T07:26:16.000Z"
+    "id": "2127649979397525698",
+    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+    "url": "https://x.com/thsottiaux/status/2127649979397525698",
+    "postCreatedAt": "2026-12-01T06:24:19.000Z"
   },
   "latest": {
-    "reset": null,
+    "reset": {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-01T19:56:30.463Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "serverchan"
+      ],
+      "origin": "live"
+    },
     "bankCredit": {
       "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
       "id": "2125784147889393806",
@@ -46,6 +71,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-01T19:56:30.463Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "serverchan"
+      ],
+      "origin": "live"
+    },
     {
       "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
       "id": "2125784147889393806",
