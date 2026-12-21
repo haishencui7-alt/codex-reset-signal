@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T09:31:39.846Z",
+  "updatedAt": "2026-12-21T19:24:19.335Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-21T09:31:39.838Z",
-    "lastSuccessAt": "2026-12-21T09:31:39.838Z",
+    "lastCheckedAt": "2026-12-21T19:24:19.331Z",
+    "lastSuccessAt": "2026-12-21T19:24:19.331Z",
     "lastRunStatus": "checked-2-posts"
   },
   "latestObservedPost": {
-    "id": "2134922280706945312",
-    "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.",
-    "url": "https://x.com/thsottiaux/status/2134922280706945312",
-    "postCreatedAt": "2026-12-21T08:01:51.000Z"
+    "id": "2135089206490013913",
+    "text": "Codex app was Feb 2 this year?! @ajambrosino",
+    "url": "https://x.com/thsottiaux/status/2135089206490013913",
+    "postCreatedAt": "2026-12-21T19:05:09.000Z"
   },
   "latest": {
     "reset": {
