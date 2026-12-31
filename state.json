@@ -3,12 +3,41 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2138435659216089127",
-  "lastCheckedAt": "2026-12-31T01:46:18.095Z",
-  "lastSuccessAt": "2026-12-31T01:46:18.095Z",
-  "lastRunStatus": "checked-10-posts",
-  "postsScanned": 466,
+  "sinceId": "2138543053027909717",
+  "lastCheckedAt": "2026-12-31T08:40:01.890Z",
+  "lastSuccessAt": "2026-12-31T08:40:01.890Z",
+  "lastRunStatus": "checked-5-posts",
+  "postsScanned": 471,
   "matches": [
+    {
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "canonicalId": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "createdAt": "2026-12-31T04:13:28.000Z",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "media": [],
+      "detectedAt": "2026-12-31T08:40:01.889Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
+          "time": {
+            "kind": "date",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions",
+        "serverchan"
+      ],
+      "notifiedAt": "2026-12-31T08:40:01.896Z"
+    },
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
       "id": "2137714741552595054",
@@ -825,14 +854,19 @@
     "2138418160546218012": "8cb1e0e1117e455c37eb4908635b8c894bd837b38d2dded47f6c04c3860ad842",
     "2138427656140116438": "5e63f90224ce604bbf7adc0dee25377f552d0be37e7e60f64408e50ec5be4c2a",
     "2138433617319936035": "38c46c76d7c14558666d165bb85ec4a66c4468e02697691c2a3655e9a55c3901",
-    "2138435659216089127": "0a43d9175dc729f99f0023f912a98856f6869030424af4ade9138e18cde2994a"
+    "2138435659216089127": "0a43d9175dc729f99f0023f912a98856f6869030424af4ade9138e18cde2994a",
+    "2138488687654748540": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+    "2138490146693820855": "25c76f0eb4bbd5507eff91f6400ee7623068aa4b4ca2a755179aca7ae6233028",
+    "2138509638547222619": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
+    "2138509895813218755": "34ff762d787492c30a4d61720970e4a746d91a9d0e8e9444019137ebca662f9b",
+    "2138543053027909717": "313063e455b13601f699044639d2fce47b5f39256162e3d54bd4dac3ef4546aa"
   },
   "latestObservedPost": {
-    "id": "2138435659216089127",
-    "canonicalId": "2138435659216089127",
-    "text": "@itssotsot OpenAI",
-    "createdAt": "2026-12-31T00:42:46.000Z",
-    "url": "https://x.com/thsottiaux/status/2138435659216089127",
+    "id": "2138543053027909717",
+    "canonicalId": "2138543053027909717",
+    "text": "@rileybrown @OpenAI @JustinBleuel Dream team",
+    "createdAt": "2026-12-31T07:49:30.000Z",
+    "url": "https://x.com/thsottiaux/status/2138543053027909717",
     "media": []
   },
   "eventParserVersion": 5
