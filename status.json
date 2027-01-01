@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:59:00.817Z",
+  "updatedAt": "2027-01-01T10:54:47.182Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-31T08:40:01.890Z",
-    "lastSuccessAt": "2026-12-31T08:40:01.890Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2027-01-01T10:54:47.176Z",
+    "lastSuccessAt": "2027-01-01T10:54:47.176Z",
+    "lastRunStatus": "checked-11-posts"
   },
   "latestObservedPost": {
-    "id": "2138543053027909717",
-    "text": "@rileybrown @OpenAI @JustinBleuel Dream team",
-    "url": "https://x.com/thsottiaux/status/2138543053027909717",
-    "postCreatedAt": "2026-12-31T07:49:30.000Z"
+    "id": "2138919977566765506",
+    "text": "@davis7 Theo started a lab?",
+    "url": "https://x.com/thsottiaux/status/2138919977566765506",
+    "postCreatedAt": "2027-01-01T08:47:16.000Z"
   },
   "latest": {
     "reset": {
